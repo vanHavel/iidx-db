@@ -11,6 +11,11 @@ export const mappings = {
         'Single': 0,
         'Double': 1,
     },
+    'unlock_type': {
+        'Base': 0,
+        'Bits': 1,
+        'Pack': 2,
+    },
     'order': {
         'title_asc': 's.english_title',
         'title_desc': 's.english_title DESC',

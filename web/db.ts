@@ -52,6 +52,9 @@ function buildQuery(params, returnCount = false, sort = 's.english_title') {
         query += ` AND c.${filter} = $${filter}`;
       }
     }
+    if ('$unlock_type' in params) {
+      query += ` AND s.unlock_type = $unlock_type`;
+    }
 
     if (!returnCount) {
         query += `

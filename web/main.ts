@@ -8,7 +8,7 @@ let maxPage = 1;
 
 function getQueryParams() {
     const params = {}
-    for (const field of ['title', 'artist', 'genre', 'difficulty', 'level', 'chart_type']) {
+    for (const field of ['title', 'artist', 'genre', 'difficulty', 'level', 'chart_type', 'unlock_type']) {
         const input = document.getElementById(field);
         if (input.value.trim()) {
             if (mappings[field]) {
